@@ -45,9 +45,9 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 | Member - Fitness | N:M | Optional (Members may or may not be associated with a fitness type) | A member can be associated with multiple fitness types. |
 
 ### Assumptions
-  - Role-Based Access: Users have different roles (e.g., admin, trainer, member), with permissions assigned based on their role.
-  -Trainer-Managed Programs: Trainers manage fitness programs, and members can join multiple fitness types, each guided by a trainer.
-  -Flexible Member Participation: Members can participate in multiple fitness programs, with   flexibility in the types and number of programs they join.
+    - Role-Based Access: Users have different roles (e.g., admin, trainer, member), with permissions assigned based on their role.
+    -Trainer-Managed Programs: Trainers manage fitness programs, and members can join multiple fitness types, each guided by a trainer.
+    -Flexible Member Participation: Members can participate in multiple fitness programs, with   flexibility in the types and number of programs they join.
 
 ---
 
@@ -78,8 +78,6 @@ The Central Library wants to manage book lending and cultural events.
 | Speaker | speaker_id (PK), name | Represents speakers for events. |
 ### Relationships and Constraints
 
-### Relationships and Constraints
-
 | Relationship | Cardinality | Participation | Notes |
 |---|---|---|---|
 | Member - Loan | 1:N | Mandatory (A member must have at least one loan) | A member can loan multiple books, but a loan belongs to one member. |
@@ -87,9 +85,11 @@ The Central Library wants to manage book lending and cultural events.
 | Member - Event | M:N | Optional (A member may or may not register for an event) | Members can register for many events, and each event can have many members. |
 | Speaker - Event | M:N | Optional (An event may or may not have a speaker) | An event can have multiple speakers, and a speaker can be assigned to multiple events. |
 ### Assumptions
-- Member-Book Loan System: A Member can borrow multiple Books with a Loan representing each borrowing transaction, which includes the loan and return dates.
--Event Participation: Members can register for multiple Events, and each Event can have multiple Members attending, with optional speakers.
--Speaker-Event Association: Events may feature one or more Speakers, and a Speaker can be involved in multiple Events.
+    - Member-Book Loan System: A Member can borrow multiple Books with a Loan representing each borrowing transaction, which includes the loan and return dates.
+    
+    -Event Participation: Members can register for multiple Events, and each Event can have multiple Members attending, with optional speakers.
+    
+    -Speaker-Event Association: Events may feature one or more Speakers, and a Speaker can be involved in multiple Events.
 
 ---
 
@@ -133,9 +133,9 @@ A popular restaurant wants to manage reservations, orders, and billing.
 | Reservation – Bill | 1:1 | Total | One bill per reservation |
 | Reservation – Waiter | 1:1 | Partial | Assigned waiter |
 ### Assumptions
-  - Each reservation occupies one table only.
-
-  -Bills always generated per reservation.
+      - Each reservation occupies one table only.
+    
+      -Bills always generated per reservation.
 
 -Service charges fixed percentage (not modeled).
 ---
