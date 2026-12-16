@@ -137,7 +137,7 @@ A popular restaurant wants to manage reservations, orders, and billing.
     
       -Bills always generated per reservation.
 
--Service charges fixed percentage (not modeled).
+    -Service charges fixed percentage (not modeled).
 ---
 
 ## Instructions for Students
