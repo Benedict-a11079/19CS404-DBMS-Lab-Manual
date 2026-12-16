@@ -46,7 +46,9 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 
 ### Assumptions
 - Role-Based Access: Users have different roles (e.g., admin, trainer, member), with permissions assigned based on their role.
+  
 -Trainer-Managed Programs: Trainers manage fitness programs, and members can join multiple fitness types, each guided by a trainer.
+
 -Flexible Member Participation: Members can participate in multiple fitness programs, with flexibility in the types and number of programs they join.
 ---
 
@@ -133,7 +135,9 @@ A popular restaurant wants to manage reservations, orders, and billing.
 | Reservation – Waiter | 1:1 | Partial | Assigned waiter |
 ### Assumptions
 - Each reservation occupies one table only.
+  
 -Bills always generated per reservation.
+
 -Service charges fixed percentage (not modeled).
 ---
 
